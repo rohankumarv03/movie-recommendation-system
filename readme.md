@@ -41,6 +41,8 @@ python -m streamlit run app.py
 
 ### Recommendations
 ![Movie recommendations](recommendations.png)
+![More movie recommendations](recommendations2.png)
+![](recommendations3.png)
 
 ## Data
 Movie metadata comes from TMDB through the Kaggle dataset
