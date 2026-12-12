@@ -34,6 +34,7 @@ Run all cells in `Movies.ipynb` once to create the model files, then start both 
 python -m uvicorn main:app --reload
 python -m streamlit run app.py
 ```
+![Home page](home.png)
 
 ## Data
 Movie metadata comes from TMDB through the Kaggle dataset
