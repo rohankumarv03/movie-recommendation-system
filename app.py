@@ -47,7 +47,6 @@ header[data-testid="stHeader"] { background: transparent; }
 # ---------- helpers ----------
 @st.cache_data(ttl=300, show_spinner=False)
 def fetch(path: str, params: dict | None = None):
-    # errors raise, so only successful replies are cached
     r = requests.get(f"{API_BASE}{path}", params=params, timeout=30)
     r.raise_for_status()
     return r.json()
@@ -99,7 +98,6 @@ def grid(cards, key: str):
                           on_click=open_movie, args=(m["tmdb_id"],))
 
 
-# ---------- pages ----------
 def home():
     st.title("Find your next movie")
     query = st.text_input(
